@@ -3,7 +3,7 @@
 **Meteorólogo · fundador y gerente general de METGO3D SpA · analista de datos y desarrollador front-end**  
 Viña del Mar, Región de Valparaíso, Chile
 
-Más de 14 años en meteorología operacional, nivología, contaminación atmosférica, pronóstico de alta cordillera y análisis de datos. Desde agosto de 2026 dirige METGO3D SpA y opera METGO_3D VIRTUALIZE: plataformas meteorológicas para agro, minería, aire, puertos y montaña.
+Más de 14 años en meteorología operacional, nivología, contaminación atmosférica, pronóstico de alta cordillera y análisis de datos. Desde agosto de 2026 dirijo METGO3D SpA y opero METGO_3D VIRTUALIZE: plataformas meteorológicas para agro, minería, aire, puertos y montaña.
 
 - Sitio comercial: [metgo3d.com](https://metgo3d.com/)
 - Contacto: [metgo3d.com/contacto](https://metgo3d.com/contacto/)
@@ -15,7 +15,7 @@ METGO3D SpA · constituida el 11-08-2026.
 
 ## Qué hago
 
-Convierto observación, pronóstico y umbral operacional en una herramienta que una faena, un predio o un puerto puede usar. El trabajo junta tres oficios:
+Convierto observación, pronóstico y umbral operacional en una herramienta que una faena, un predio o un puerto puede usar. Mi trabajo junta tres oficios:
 
 - Meteorología de terreno: estaciones, campañas nivales, calidad del aire y pronóstico para operación.
 - Análisis de datos: series, reportería, SQL, Python y modelos de apoyo a la decisión.
@@ -25,17 +25,17 @@ La portada de cada plataforma se puede revisar en vivo. El panel operativo pide 
 
 ## Muestra de las herramientas publicadas
 
-Capturas del 26-12-2026. Los valores de las tarjetas cambian con el dato del momento.
+Estas capturas muestran las portadas públicas. Los valores de las tarjetas cambian con el dato del momento.
 
 ### Sitio comercial
 
-[metgo3d.com](https://metgo3d.com/) presenta los sistemas, el catálogo y el contacto. En esa revisión la cinta superior ya mostraba lecturas de Quillota, VENTORA, Copiapó, Paine, Mantos Blancos y MJO Chile.
+En [metgo3d.com](https://metgo3d.com/) presento los sistemas, el catálogo y el contacto. La cinta superior muestra lecturas de Quillota, VENTORA, Copiapó, Paine, Mantos Blancos y MJO Chile.
 
 ![Portada de metgo3d.com](muestras/metgo3d.png)
 
 ### METGO Agro
 
-Monitoreo agrometeorológico para Quillota y el valle del Aconcagua: helada, temperaturas, riego y condiciones de aplicación. La portada pública mostró la lectura de helada de Quillota.
+Monitoreo agrometeorológico para Quillota y el valle del Aconcagua: helada, temperaturas, riego y condiciones de aplicación.
 
 [Abrir METGO Agro](https://metgo-quillota.pages.dev/)
 
@@ -43,7 +43,7 @@ Monitoreo agrometeorológico para Quillota y el valle del Aconcagua: helada, tem
 
 ### VENTORA Faena
 
-Ventanas de izaje: pronóstico en el punto de la faena, umbral de grúa y respaldo de la decisión. La portada declara un horizonte de 72 horas.
+Ventanas de izaje: pronóstico en el punto de la faena, umbral de grúa y respaldo de la decisión, con un horizonte de 72 horas. Este pronóstico de sitio no corre WRF ni CALPUFF; esos esquemas quedan fuera de lo que muestra la pantalla.
 
 [Abrir VENTORA Faena](https://metgo-spati.pages.dev/)
 
@@ -51,7 +51,7 @@ Ventanas de izaje: pronóstico en el punto de la faena, umbral de grúa y respal
 
 ### Clima en Pantalla
 
-Demostración de marca blanca para TV, pantallas y recintos. La propia página indica que los valores del recuadro son datos de demostración.
+Demostración de marca blanca para TV, pantallas y recintos. Los valores del recuadro son datos de demostración.
 
 [Abrir la demostración](https://metgo-clima-pantalla.pages.dev/)
 
@@ -59,7 +59,7 @@ Demostración de marca blanca para TV, pantallas y recintos. La propia página i
 
 ### Prototipo anterior: METGO 3D Copiapó
 
-Antes de las plataformas actuales publiqué un tablero de Copiapó con mapa, gráficos y una tabla de 12 estaciones. Sigue en línea como prototipo. Esta revisión no revalidó esas lecturas como observación en vivo.
+Antes de las plataformas actuales publiqué un tablero de Copiapó con mapa, gráficos y una tabla de 12 estaciones. Sigue en línea como prototipo formativo.
 
 [Abrir el prototipo](https://miguellucero123.github.io/METGO-3D-COPIAPO/) · [Repositorio](https://github.com/miguellucero123/METGO-3D-COPIAPO)
 
@@ -86,16 +86,12 @@ Otras superficies públicas:
 | Clima en Pantalla | Demostración de pantallas | [metgo-clima-pantalla.pages.dev](https://metgo-clima-pantalla.pages.dev/) |
 | MJO Chile | Tendencia de lluvia de las próximas semanas | [metgo3d.com/mjo_chile](https://metgo3d.com/mjo_chile/) |
 
-El 26-12-2026 esas portadas respondieron HTTP 200. En METGO Aire y en Tronadura y Polvo la tarjeta «ahora» seguía sin dato al momento de la captura. Por eso esas dos pantallas no van en la muestra.
-
-La portada de VENTORA Faena declara que ese pronóstico de sitio no corre WRF ni CALPUFF. Esos esquemas quedan fuera de lo que esa pantalla muestra.
-
 ## Cómo está armado el sistema publicado
 
 - Front: SPA Vue 3 en Cloudflare Pages.
 - API: Flask en Render, `https://metgo-api.onrender.com`.
 - Datos: Supabase, con bases separadas para agro y minería.
-- Fuentes que las portadas declaran: estaciones, Open-Meteo y la API METGO. El sitio comercial también publica MJO Chile y, en la línea de minería, detección de rayos.
+- Fuentes de datos: estaciones, Open-Meteo y la API METGO. En el sitio comercial también publico MJO Chile y, en la línea de minería, detección de rayos.
 
 Los repositorios de la plataforma comercial no están abiertos en este perfil. Este README enlaza la herramienta publicada, no el código privado.
 
@@ -103,24 +99,22 @@ Los repositorios de la plataforma comercial no están abiertos en este perfil. E
 
 Estos repositorios sí se pueden abrir. Algunos son producto, otros son prototipo o entrega de formación.
 
-| Repositorio | Qué es | Demo |
-|---|---|---|
-| [METGO-3D-COPIAPO](https://github.com/miguellucero123/METGO-3D-COPIAPO) | Prototipo de meteorología y calidad del aire en Copiapó, con mapa Folium y Random Forest | [GitHub Pages](https://miguellucero123.github.io/METGO-3D-COPIAPO/) |
-| [WeatherLocal-Copiap-](https://github.com/miguellucero123/WeatherLocal-Copiap-) | Versión anterior del mismo prototipo. Su README indica datos simulados con fines educativos | [GitHub Pages](https://miguellucero123.github.io/WeatherLocal-Copiap-/) publica hoy el README, no el tablero |
-| [dashboard-metgo-quillota](https://github.com/miguellucero123/dashboard-metgo-quillota) | Dashboard de monitoreo meteorológico y agrícola en Quillota | Sin demo pública comprobada |
-| [weather-frontend-m2](https://github.com/miguellucero123/weather-frontend-m2) | App de clima para Torres del Paine y ciudades cercanas, con Open-Meteo y Leaflet | La URL de Pages muestra el README |
-| [weather-frontend-m3](https://github.com/miguellucero123/weather-frontend-m3) | SPA Vue 3 de ClimaTorre, con sesión simulada. No es METGO Indómita | Sin GitHub Pages |
-| [cv-generator-pro](https://github.com/miguellucero123/cv-generator-pro) | Generador de currículum: Vue 3, Express y MongoDB | Sin demo pública comprobada |
-| [speechcraft-pro](https://github.com/miguellucero123/speechcraft-pro) | Motor de prompts para speeches de entrenamiento normativo | Sin demo pública comprobada |
-| [contech-mobile](https://github.com/miguellucero123/contech-mobile) | Gestión de obra en Streamlit | Sin demo pública comprobada |
-| [forest-fire-monitor-biobio](https://github.com/miguellucero123/forest-fire-monitor-biobio) | Página de monitor de incendios forestales del Biobío, con Sass y Leaflet | Sin GitHub Pages |
-| [MP](https://github.com/miguellucero123/MP) | Portafolio estático | [GitHub Pages](https://miguellucero123.github.io/MP/) todavía muestra la portada anterior |
-| [Portafolio_Web](https://github.com/miguellucero123/Portafolio_Web) | Portafolio y dashboards Plotly de la etapa de marca personal | — |
-| [Marca-Personal](https://github.com/miguellucero123/Marca-Personal) | Portafolio modular anterior | — |
+| Repositorio | Descripción |
+|---|---|
+| [METGO-3D-COPIAPO](https://github.com/miguellucero123/METGO-3D-COPIAPO) | Prototipo de meteorología y calidad del aire en Copiapó, con mapa Folium y Random Forest. Demo en [GitHub Pages](https://miguellucero123.github.io/METGO-3D-COPIAPO/). |
+| [WeatherLocal-Copiap-](https://github.com/miguellucero123/WeatherLocal-Copiap-) | Versión anterior del mismo prototipo, con datos simulados con fines educativos. |
+| [dashboard-metgo-quillota](https://github.com/miguellucero123/dashboard-metgo-quillota) | Dashboard de monitoreo meteorológico y agrícola en Quillota. |
+| [weather-frontend-m2](https://github.com/miguellucero123/weather-frontend-m2) | App de clima para Torres del Paine y ciudades cercanas, con Open-Meteo y Leaflet. |
+| [weather-frontend-m3](https://github.com/miguellucero123/weather-frontend-m3) | SPA Vue 3 de ClimaTorre, con sesión simulada; proyecto formativo distinto de METGO Indómita. |
+| [cv-generator-pro](https://github.com/miguellucero123/cv-generator-pro) | Generador de currículum: Vue 3, Express y MongoDB. |
+| [speechcraft-pro](https://github.com/miguellucero123/speechcraft-pro) | Motor de prompts para speeches de entrenamiento normativo. |
+| [contech-mobile](https://github.com/miguellucero123/contech-mobile) | Gestión de obra en Streamlit. |
+| [forest-fire-monitor-biobio](https://github.com/miguellucero123/forest-fire-monitor-biobio) | Monitor de incendios forestales del Biobío, con Sass y Leaflet. |
+| [MP](https://github.com/miguellucero123/MP) | Portafolio estático. |
+| [Portafolio_Web](https://github.com/miguellucero123/Portafolio_Web) | Portafolio y dashboards Plotly de la etapa de marca personal. |
+| [Marca-Personal](https://github.com/miguellucero123/Marca-Personal) | Portafolio modular anterior. |
 
 No destaco aquí los repositorios de práctica del bootcamp ni los forks. Siguen en el perfil, en la lista de repositorios.
-
-El README publicado de WeatherLocal declara una precisión cercana a 84 % para su clasificador. Esa cifra no se revalidó en esta revisión, y el mismo README dice que los datos meteorológicos son simulados.
 
 ## Trayectoria
 
@@ -147,7 +141,7 @@ El territorio de ese trabajo es el borde costero, la depresión intermedia y la 
 
 ## Stack
 
-**Meteorología y modelos.** Pronóstico operacional, análisis sinóptico, nivología, contaminación atmosférica, teledetección. Interpretación de WRF, GFS y ECMWF. En las plataformas publicadas, el dato en vivo se declara desde estaciones, Open-Meteo y la API METGO.
+**Meteorología y modelos.** Pronóstico operacional, análisis sinóptico, nivología, contaminación atmosférica, teledetección. Interpretación de WRF, GFS y ECMWF. En las plataformas publicadas trabajo con estaciones, Open-Meteo y la API METGO.
 
 **Datos.** Python, SQL, Pandas, NumPy, Matplotlib, Jupyter, scikit-learn, Power BI y Tableau. PostgreSQL y Supabase.
 
@@ -159,4 +153,4 @@ El territorio de ese trabajo es el borde costero, la depresión intermedia y la 
 
 Para una demostración o una operación concreta: [metgo3d.com/contacto](https://metgo3d.com/contacto/).
 
-Este repositorio es el perfil público de GitHub. La licencia del repositorio está en [`LICENSE`](LICENSE).
+Este repositorio es mi perfil público de GitHub. La licencia del repositorio está en [`LICENSE`](LICENSE).
