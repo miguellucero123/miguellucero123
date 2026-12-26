@@ -43,7 +43,7 @@ Monitoreo agrometeorológico para Quillota y el valle del Aconcagua: helada, tem
 
 ### VENTORA Faena
 
-Ventanas de izaje: pronóstico en el punto de la faena, umbral de grúa y respaldo de la decisión, con un horizonte de 72 horas. Este pronóstico de sitio no corre WRF ni CALPUFF; esos esquemas quedan fuera de lo que muestra la pantalla.
+Ventanas de izaje: pronóstico en el punto de la faena, umbral de grúa y respaldo de la decisión, con un horizonte de 72 horas.
 
 [Abrir VENTORA Faena](https://metgo-spati.pages.dev/)
 
